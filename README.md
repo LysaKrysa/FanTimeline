@@ -1,4 +1,4 @@
-# My Gig Log
+# Fan Timeline
 
 A modern web application for music enthusiasts to log, track, and share their concert and festival experiences.
 
