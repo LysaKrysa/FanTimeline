@@ -46,7 +46,7 @@ Its made for a single user for private use with no multiple accounts system.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/LysaKrysa/FanTimeline
 cd my-gig-log
 ```
 
@@ -126,13 +126,19 @@ VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
 
 ## Screenshots 🖼️
 
-![EventTab](./Assets/EventTab.png)
-![Event](./Assets/Event.png)
-![EventLog](./Assets/EventLog.png)
-![Profile](./Assets/Profile.png)
-![Stats](./Assets/Stats.png)
-![Artist](./Assets/Artist.png)
-![Posts](./Assets/Posts.png)
+| Event Tab | Event | Event Log |
+|----------|-------|-----------|
+| ![EventTab](./Assets/EventTab.png) | ![Event](./Assets/Event.png) | ![EventLog](./Assets/EventLog.png) |
+
+| Profile | Stats | Artist |
+|--------|-------|--------|
+| ![Profile](./Assets/Profile.png) | ![Stats](./Assets/Stats.png) | ![Artist](./Assets/Artist.png) |
+
+| Posts |
+|-------|
+| ![Posts](./Assets/Posts.png) |
+
+
 
 ---
 
