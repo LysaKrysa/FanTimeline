@@ -9,7 +9,8 @@
 
 Fan Timeline is a modern web application for music fans to log, track, and revisit their concert and festival experiences.  
 Built with a clean UI, local-first storage, and future-ready cloud integration.
-Its made for a single user for private use with no multiple accounts system.
+This app is built for individual, private use. All data is stored locally on the device, with no account system or cross-device synchronization. 
+Events created on one device remain exclusive to that device.
 
 ---
 
