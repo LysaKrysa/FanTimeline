@@ -126,9 +126,13 @@ VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
 
 ## Screenshots 🖼️
 
+![EventTab](./Assets/EventTab.png)
+![Event](./Assets/Event.png)
+![EventLog](./Assets/EventLog.png)
 ![Profile](./Assets/Profile.png)
-![Stats](./Assets/Profile.png)
-![EventLog](./Assets/Profile.png)
+![Stats](./Assets/Stats.png)
+![Artist](./Assets/Artist.png)
+![Posts](./Assets/Posts.png)
 
 ---
 
